@@ -4,7 +4,7 @@ The Go SDK and the Protobuf contracts for acasa plugins. There is no code yet. D
 
 ## Rules
 
-- The SDK is strictly Apache-2.0. Never copy AGPL code into it, not even from `acasa`.
+- The SDK is AGPL-3.0-or-later, like all of acasa, and so is every plugin that uses it.
 - While the SDK lives in `acasa/sdk`, change it there and not here.
 - Once stable, contracts only grow. Removing or renaming anything means a new version, such as `remote_access.v2`. An alpha contract may change in any release.
 - Never edit generated files.
